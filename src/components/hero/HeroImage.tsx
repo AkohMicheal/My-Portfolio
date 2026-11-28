@@ -40,15 +40,15 @@ const HeroImage: React.FC = () => {
 
           {/* Quick Metrics Bar */}
           <div className="mt-3 pt-3 border-t border-gray-100 grid grid-cols-3 gap-2 text-center">
-            <div className="px-2 py-1 bg-gray-50 rounded-lg">
+            <div className="px-2 py-1.5 bg-gray-50 border border-gray-100/80 hover:bg-emerald-50/70 hover:border-emerald-200/60 rounded-lg transition-all duration-200 cursor-default">
               <p className="text-xs font-semibold text-gray-900">Next.js & React</p>
               <p className="text-[10px] text-gray-500">Modern App Router</p>
             </div>
-            <div className="px-2 py-1 bg-gray-50 rounded-lg">
+            <div className="px-2 py-1.5 bg-gray-50 border border-gray-100/80 hover:bg-emerald-50/70 hover:border-emerald-200/60 rounded-lg transition-all duration-200 cursor-default">
               <p className="text-xs font-semibold text-gray-900">Kafka & Node</p>
               <p className="text-[10px] text-gray-500">Microservices</p>
             </div>
-            <div className="px-2 py-1 bg-gray-50 rounded-lg">
+            <div className="px-2 py-1.5 bg-gray-50 border border-gray-100/80 hover:bg-emerald-50/70 hover:border-emerald-200/60 rounded-lg transition-all duration-200 cursor-default">
               <p className="text-xs font-semibold text-gray-900">Python & ML</p>
               <p className="text-[10px] text-gray-500">FastAPI & Pytest</p>
             </div>

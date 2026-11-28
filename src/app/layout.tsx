@@ -3,6 +3,7 @@ import "./globals.css";
 import "@fontsource/fira-code";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import CustomCursor from "@/components/ui/CustomCursor";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://michealakohportfolio.vercel.app"),
@@ -63,6 +64,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <head></head>
       <body className="antialiased">
+        <CustomCursor />
         {children}
         <Analytics />
         <SpeedInsights />

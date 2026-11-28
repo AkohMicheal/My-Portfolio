@@ -9,13 +9,13 @@ interface ProjectCardProps {
 
 const MainProjectCard: React.FC<ProjectCardProps> = ({ mainprojects }) => {
   return (
-    <div className="bg-gray-50 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition flex flex-col h-full">
-      <div className="relative w-full h-48 bg-gray-200">
+    <div className="group relative bg-gray-50 rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col h-full border border-gray-100/80 hover:border-emerald-500/30">
+      <div className="relative w-full h-48 bg-gray-200 overflow-hidden">
         <Image
           src={mainprojects.image}
           alt={mainprojects.title}
           fill
-          className="object-cover"
+          className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
       </div>
       <div className="p-5 flex flex-col flex-grow">

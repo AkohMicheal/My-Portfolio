@@ -47,12 +47,13 @@ export const mainprojects: Project[] = [
     github: "https://github.com/AkohMicheal/Deepfake-Complete-WebApp-Project"
   },
   {
-    title: "Aura Properties — Modern Real Estate SaaS",
-    description: "High-performance property discovery and leasing platform built with Next.js 16, React 19, and Tailwind CSS v4. Features instantaneous URL query state synchronization, zero cumulative layout shift (CLS), and headless component ergonomics.",
-    tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "@base-ui/react"],
+    title: "MariRealty — Institutional Real Estate Advisory & Cooperative Platform",
+    description: "High-performance institutional real estate advisory and cooperative land-banking platform. Features an interactive mathematical yield cashback simulator (RECB), multi-tier property payment schedules with legal title verification, an embedded Sanity Studio backoffice, and omnichannel lead ingestion with Supabase & Resend.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Sanity CMS", "Supabase", "Resend"],
     image: "/assets/project3.png",
-    link: "https://aura-properties-saas.vercel.app",
-    github: "https://github.com/AkohMicheal/aura-properties-saas"
+    link: "https://github.com/AkohMicheal/realtor-platform",
+    github: "https://github.com/AkohMicheal/realtor-platform",
+    isClientWork: true
   },
   {
     title: "GoVolo — Collaborative Workspace Platform",

@@ -1,5 +1,6 @@
 import Project1 from "./../../../public/assets/project1.png";
 import Project2 from "./../../../public/assets/project2.png";
+import Project3 from "./../../../public/assets/project3.png";
 import Project5 from "./../../../public/assets/project5.png";
 import type { StaticImageData } from "next/image";
 
@@ -23,6 +24,15 @@ export const projects: Project[] = [
     github: "https://github.com/AkohMicheal/AkohGrid",
   },
   {
+    title: "MariRealty — Institutional Real Estate Advisory Platform",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Sanity CMS", "Supabase", "Resend"],
+    description: "Institutional real estate advisory and land-banking cooperative platform. Engineered an interactive mathematical yield cashback simulator (RECB), multi-tier property payment schedules with legal title verification, and an omnichannel lead pipeline with Supabase & Resend.",
+    image: Project3,
+    link: "https://github.com/AkohMicheal/realtor-platform",
+    github: "https://github.com/AkohMicheal/realtor-platform",
+    isClientWork: true,
+  },
+  {
     title: "FMCG Festival — High-Concurrency Ticketing Platform",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Drizzle ORM", "Paystack", "Sanity"],
     description: "Production multi-tier event ticketing platform. Configured zero-budget edge routing via DNS CNAME automation, decoupled content delivery through Sanity headless CMS to achieve LCP < 1.1s, and secured idempotent Paystack payment processing.",
@@ -38,8 +48,6 @@ export const projects: Project[] = [
     link: "https://focuspawakoh.vercel.app/",
     github: "https://github.com/AkohMicheal/AkohFlow",
   },
-
-
   {
     title: "Dual-Stream Deepfake Detection System",
     tags: ["TensorFlow", "FastAPI", "Next.js", "OpenCV", "DCT", "XAI"],

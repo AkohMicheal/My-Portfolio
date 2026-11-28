@@ -9,7 +9,7 @@ interface ProjectCardProps {
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
-    <div className="group relative bg-gray-50 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
+    <div className="group relative bg-gray-50 rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col h-full border border-gray-100/80 hover:border-emerald-500/30">
       {/* Image Section */}
       <div className="aspect-w-16 aspect-h-9 relative overflow-hidden bg-gray-200">
         <Image
