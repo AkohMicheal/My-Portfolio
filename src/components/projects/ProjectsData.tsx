@@ -28,7 +28,7 @@ export const projects: Project[] = [
     tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Sanity CMS", "Supabase", "Resend"],
     description: "Institutional real estate advisory and land-banking cooperative platform. Engineered an interactive mathematical yield cashback simulator (RECB), multi-tier property payment schedules with legal title verification, and an omnichannel lead pipeline with Supabase & Resend.",
     image: Project3,
-    link: "https://github.com/AkohMicheal/realtor-platform",
+    link: "https://www.marirealty.ng/",
     github: "https://github.com/AkohMicheal/realtor-platform",
     isClientWork: true,
   },
